@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=83.0.0"]  # CVE-2026-59890 (sdist MANIFEST exclusion bypass) fixed in 83.0.0
+requires = ["setuptools>=84.1.0"]  # CVE-2026-59890 (sdist MANIFEST exclusion bypass) fixed in 83.0.0
 build-backend = "setuptools.build_meta"
 
 [project]
